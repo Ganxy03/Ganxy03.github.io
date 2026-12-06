@@ -6,7 +6,7 @@
   <link href="https://blog.ganxy03.cn/atom.xml" rel="self"/>
   
   <link href="https://blog.ganxy03.cn/"/>
-  <updated>2026-12-04T07:00:00.000Z</updated>
+  <updated>2026-12-06T07:00:00.000Z</updated>
   <id>https://blog.ganxy03.cn/</id>
   
   <author>
@@ -15,6 +15,31 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>fnOS TrimACL and Transmission: Permissions That Ignore POSIX</title>
+    <link href="https://blog.ganxy03.cn/posts/80106/"/>
+    <id>https://blog.ganxy03.cn/posts/80106/</id>
+    <published>2026-12-06T07:00:00.000Z</published>
+    <updated>2026-12-06T07:00:00.000Z</updated>
+    
+    
+    <summary type="html">On fnOS, trimafs ignores chmod, chown and setfacl. Here is the only ACL method that works, plus a repeatable recovery procedure for stuck downloads.</summary>
+    
+    
+    
+    <category term="Storage &amp; NAS" scheme="https://blog.ganxy03.cn/categories/Storage-NAS/"/>
+    
+    
+    <category term="NAS" scheme="https://blog.ganxy03.cn/tags/NAS/"/>
+    
+    <category term="fnOS" scheme="https://blog.ganxy03.cn/tags/fnOS/"/>
+    
+    <category term="Transmission" scheme="https://blog.ganxy03.cn/tags/Transmission/"/>
+    
+    <category term="Permissions" scheme="https://blog.ganxy03.cn/tags/Permissions/"/>
+    
+  </entry>
   
   <entry>
     <title>Resetting Passwords on ESXi Virtual Machines (Linux and Windows)</title>
@@ -452,27 +477,6 @@
     <category term="MySQL" scheme="https://blog.ganxy03.cn/tags/MySQL/"/>
     
     <category term="Backup" scheme="https://blog.ganxy03.cn/tags/Backup/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>VMware: Creating a CentOS 7 Virtual Machine</title>
-    <link href="https://blog.ganxy03.cn/posts/5030/"/>
-    <id>https://blog.ganxy03.cn/posts/5030/</id>
-    <published>2023-07-11T09:12:27.000Z</published>
-    <updated>2024-10-06T17:01:01.000Z</updated>
-    
-    
-    <summary type="html">Create a CentOS 7 virtual machine in VMware and get its networking working.</summary>
-    
-    
-    
-    <category term="Virtualization" scheme="https://blog.ganxy03.cn/categories/Virtualization/"/>
-    
-    
-    <category term="CentOS" scheme="https://blog.ganxy03.cn/tags/CentOS/"/>
-    
-    <category term="VMware" scheme="https://blog.ganxy03.cn/tags/VMware/"/>
     
   </entry>
   
