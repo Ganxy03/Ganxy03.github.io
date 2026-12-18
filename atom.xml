@@ -6,7 +6,7 @@
   <link href="https://blog.ganxy03.cn/atom.xml" rel="self"/>
   
   <link href="https://blog.ganxy03.cn/"/>
-  <updated>2026-12-15T07:00:00.000Z</updated>
+  <updated>2026-12-18T07:00:00.000Z</updated>
   <id>https://blog.ganxy03.cn/</id>
   
   <author>
@@ -15,6 +15,29 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Localising Images in Obsidian Notes</title>
+    <link href="https://blog.ganxy03.cn/posts/80110/"/>
+    <id>https://blog.ganxy03.cn/posts/80110/</id>
+    <published>2026-12-18T07:00:00.000Z</published>
+    <updated>2026-12-18T07:00:00.000Z</updated>
+    
+    
+    <summary type="html">A repeatable pass that moves remote images into the vault, rewrites the links and leaves no broken references behind.</summary>
+    
+    
+    
+    <category term="Tooling" scheme="https://blog.ganxy03.cn/categories/Tooling/"/>
+    
+    
+    <category term="Markdown" scheme="https://blog.ganxy03.cn/tags/Markdown/"/>
+    
+    <category term="Obsidian" scheme="https://blog.ganxy03.cn/tags/Obsidian/"/>
+    
+    <category term="Automation" scheme="https://blog.ganxy03.cn/tags/Automation/"/>
+    
+  </entry>
   
   <entry>
     <title>One kill -9 That Took Down a Proxmox Host</title>
@@ -371,9 +394,9 @@
     
     <category term="Hadoop" scheme="https://blog.ganxy03.cn/tags/Hadoop/"/>
     
-    <category term="Linux" scheme="https://blog.ganxy03.cn/tags/Linux/"/>
-    
     <category term="Cluster" scheme="https://blog.ganxy03.cn/tags/Cluster/"/>
+    
+    <category term="Linux" scheme="https://blog.ganxy03.cn/tags/Linux/"/>
     
   </entry>
   
@@ -464,27 +487,6 @@
     <category term="VS Code" scheme="https://blog.ganxy03.cn/tags/VS-Code/"/>
     
     <category term="code-server" scheme="https://blog.ganxy03.cn/tags/code-server/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Installing MySQL on CentOS 7</title>
-    <link href="https://blog.ganxy03.cn/posts/59344/"/>
-    <id>https://blog.ganxy03.cn/posts/59344/</id>
-    <published>2023-08-01T04:48:03.000Z</published>
-    <updated>2024-10-06T17:01:01.000Z</updated>
-    
-    
-    <summary type="html">Install and initialise MySQL on CentOS 7, from repository setup to the first login.</summary>
-    
-    
-    
-    <category term="Databases" scheme="https://blog.ganxy03.cn/categories/Databases/"/>
-    
-    
-    <category term="MySQL" scheme="https://blog.ganxy03.cn/tags/MySQL/"/>
-    
-    <category term="CentOS" scheme="https://blog.ganxy03.cn/tags/CentOS/"/>
     
   </entry>
   
